@@ -10,3 +10,9 @@ This is a heightmap of the area the storms were in.
 The storm went from the area near Oceanside, then into the mountains in fallbrook, and then through Temecula. It then died out after Temecula, and went to Hemet.
 
 A CM1 simulation of the event is currently being run and will be shown later, using the ERA5 data to make a sounding for each of the hours.
+
+## First CM1 Run
+<img src=firstcm1run.gif>
+
+This GIF depicts the first CM1 run we have tried, in recreating the February 19 2005 tornado.
+I placed warm bubble at 2K under Oceanside, near where the storm started in real life. I will grab some data of the storm to see exactly where the storm happened.
