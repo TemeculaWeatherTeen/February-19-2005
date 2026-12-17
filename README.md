@@ -15,6 +15,4 @@ A CM1 simulation of the event is currently being run and will be shown later, us
 <img src=firstcm1run.gif>
 
 This GIF depicts the first CM1 run I have tried, in recreating the February 19 2005 tornado.
-I placed warm bubble at 2K under Oceanside. The real storm was south of Coronado, moving north as a line of showers. It reached Oceanside and deepened, getting tall enough to reach winds moving northeast. The storm then moved with the winds and turned, forming a hook echo and a tornado along the way. The storm made its way through the mountains, with the tornado reaching F1 as it went through Temecula. 
-
-I will run WRF with the ERA5 sounding and use it to help cm1 along with the storm a bit.
+Next, I will use radar data assimilation in CM1.
